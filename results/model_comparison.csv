@@ -1,0 +1,9 @@
+model,split,RMSE,MAE,R2
+Ridge (sklearn),val,174.37,136.298,0.39
+Ridge (sklearn),test,160.29,118.152,0.445
+Random Forest,val,81.286,56.446,0.867
+Random Forest,test,96.957,67.845,0.797
+Gradient Boosting,val,70.762,49.428,0.9
+Gradient Boosting,test,79.852,56.14,0.862
+MLP (PyTorch),val,77.68,51.592,0.879
+MLP (PyTorch),test,77.644,50.493,0.87

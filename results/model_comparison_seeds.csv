@@ -1,0 +1,5 @@
+model,test_RMSE_mean,test_RMSE_std,test_R2_mean
+Ridge,160.29,0.0,0.445
+Random Forest,97.256,0.643,0.796
+Gradient Boosting,80.017,1.136,0.862
+MLP (PyTorch),84.501,2.354,0.846
